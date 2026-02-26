@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BrightSmile Dental Hospital Singapore</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f8fb;
+}
+
+/* Header */
+header {
+    background: #0a7cff;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+/* Hero */
+.hero {
+    background: url('https://images.unsplash.com/photo-1588776814546-ec7e4cba1e6e') center/cover no-repeat;
+    height: 400px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.hero button {
+    padding: 12px 25px;
+    border: none;
+    background: #0a7cff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Section */
+section {
+    padding: 50px 40px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Services */
+.services {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.service-card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* Doctors */
+.doctors {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.doctor-card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    width: 220px;
+}
+
+.doctor-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Appointment */
+.appointment {
+    background: #0a7cff;
+    color: white;
+    text-align: center;
+}
+
+.appointment input, .appointment button {
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.appointment button {
+    background: white;
+    color: #0a7cff;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background: #002147;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>BrightSmile Dental</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">Doctors</a>
+        <a href="#">Appointment</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>Your Trusted Dental Hospital in Singapore</h2>
+    <p>Advanced Dental Care with Expert Specialists</p>
+    <button>Book Appointment</button>
+</div>
+
+<section>
+    <h2 class="section-title">Our Services</h2>
+    <div class="services">
+        <div class="service-card">
+            <h3>General Dentistry</h3>
+            <p>Routine checkups, cleaning, fillings</p>
+        </div>
+        <div class="service-card">
+            <h3>Cosmetic Dentistry</h3>
+            <p>Teeth whitening, veneers, smile design</p>
+        </div>
+        <div class="service-card">
+            <h3>Dental Implants</h3>
+            <p>Permanent tooth replacement solutions</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Our Dentists</h2>
+    <div class="doctors">
+        <div class="doctor-card">
+            <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e">
+            <h3>Dr. Lim Wei Ming</h3>
+            <p>Orthodontist</p>
+        </div>
+        <div class="doctor-card">
+            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f">
+            <h3>Dr. Sarah Tan</h3>
+            <p>Cosmetic Dentist</p>
+        </div>
+        <div class="doctor-card">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2">
+            <h3>Dr. David Lee</h3>
+            <p>Implant Specialist</p>
+        </div>
+    </div>
+</section>
+
+<section class="appointment">
+    <h2>Book an Appointment</h2>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <input type="date">
+    <br>
+    <button>Submit</button>
+</section>
+
+<footer>
+    <p>BrightSmile Dental Hospital | Singapore</p>
+    <p>Email: info@brightsmile.sg | Phone: +65 6123 4567</p>
+</footer>
+
+</body>
+</html>
